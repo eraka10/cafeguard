@@ -1,0 +1,16 @@
+{
+  "name": "cafeguard",
+  "version": "1.0.0",
+  "description": "CafeGuard — API security & JWT auth demo (coursework topic 12)",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron ."
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@electron/packager": "^20.3.1",
+    "electron": "^45.8.1"
+  }
+}
