@@ -12,7 +12,7 @@
 
 | Жүйе / Система | Файл |
 |---|---|
-| 🪟 Windows | `CafeGuard-Windows.zip` → `CafeGuard.exe` |
+| 🪟 Windows | `CafeGuard-win32-x64.zip` → `CafeGuard.exe` |
 | 🍎 macOS (M1/M2/M3/M4) | `CafeGuard-Mac.zip` → `CafeGuard.app` |
 
 - **Windows:** SmartScreen ескертсе / если предупредит SmartScreen: «Подробнее» → «Выполнить в любом случае».
